@@ -1,7 +1,7 @@
 # 🪐 Rami Al Osman
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=black&height=180&section=header&text=Full-Stack%20Developer&fontSize=42&fontColor=FFF&fontAlignY=40&animation=fadeIn" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=black&height=180&section=header&text=Software%20Engineer&fontSize=42&fontColor=FFF&fontAlignY=40&animation=fadeIn" width="100%"/>
 </div>
 
 <p align="center" style="max-width: 70ch; margin: 0 auto; line-height: 1.6; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; padding: 1em;">
