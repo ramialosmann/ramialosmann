@@ -1,23 +1,23 @@
-# 🪐 Rami Al Osman
+# Rami Al Osman
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=black&height=180&section=header&text=Software%20Engineer&fontSize=42&fontColor=FFF&fontAlignY=40&animation=fadeIn" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=black&height=180&section=header&text=AI%20Systems%20Engineer&fontSize=42&fontColor=FFF&fontAlignY=40&animation=fadeIn" width="100%"/>
 </div>
 
 <p align="center" style="max-width: 70ch; margin: 0 auto; line-height: 1.6; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; padding: 1em;">
-  Crafting scalable, modern web applications with a passion for clean code and innovative solutions. Specializing in the Next.js ecosystem with TypeScript, I transform ideas into production-ready applications that drive real business value.
+  Full-stack engineer shipping AI-augmented platforms in the medical supply space — orthodontics and audiology workflows used daily by labs, clinics, and distributors. Built and deployed a production OpenAI-powered analytics pipeline. Currently extending into RAG and agentic systems. Daily Claude Code user with a deliberate <b>discuss → plan → verify → execute → test</b> workflow.
 </p>
 
 <div align="center">
   <a href="https://alosman.dev" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Portfolio-%23FF6B6B.svg?logo=google-chrome&logoColor=white&style=for-the-badge" alt="Portfolio" />
   </a>
-  
+
   <a href="https://www.linkedin.com/in/ramialosmann" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white&style=for-the-badge" alt="LinkedIn" />
   </a>
 
-  <a href="mailto:info@alosman.dev" target="_blank" rel="noopener noreferrer">
+  <a href="mailto:alosman.dev@gmail.com" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Email-%23EA4335.svg?logo=gmail&logoColor=white&style=for-the-badge" alt="Email" />
   </a>
 </div>
@@ -29,42 +29,52 @@
 </h2>
 
 <div align="center">
-  <!-- Backend Core -->
-  <h3>🚀 Backend Core</h3>
+
+  <!-- AI / LLM -->
+  <h3>🧠 AI / LLM</h3>
   <p>
-    <img src="https://skillicons.dev/icons?i=nodejs,express,apollo,graphql,typescript,prisma" /> 
+    <img src="https://img.shields.io/badge/OpenAI-412991?logo=openai&logoColor=white&style=for-the-badge" alt="OpenAI" />
+    <img src="https://img.shields.io/badge/Claude-D97757?logo=anthropic&logoColor=white&style=for-the-badge" alt="Claude" />
+    <img src="https://img.shields.io/badge/Claude%20Code-000000?logo=anthropic&logoColor=white&style=for-the-badge" alt="Claude Code" />
+    <img src="https://img.shields.io/badge/RAG-1F6FEB?style=for-the-badge" alt="RAG" />
+    <img src="https://img.shields.io/badge/Prompt%20Engineering-7A4DFF?style=for-the-badge" alt="Prompt Engineering" />
   </p>
-  
-  <!-- Frontend & UI -->
-  <h3>⚡ Frontend & UI</h3>
+
+  <!-- Frontend -->
+  <h3>⚡ Frontend</h3>
   <p>
-    <img src="https://skillicons.dev/icons?i=nextjs,tailwind,react" />
+    <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,ts" />
+    <img src="https://img.shields.io/badge/shadcn%2Fui-000000?logo=shadcnui&logoColor=white&style=for-the-badge" alt="shadcn/ui" />
   </p>
-  
-  <!-- Database & Cloud -->
-  <h3>🗄️ Database & Cloud</h3>
+
+  <!-- Backend -->
+  <h3>🚀 Backend</h3>
   <p>
-    <img src="https://skillicons.dev/icons?i=mongodb,postgres,supabase,aws,vercel,docker" />
+    <img src="https://skillicons.dev/icons?i=nodejs,graphql,ts" />
   </p>
-  
-  <!-- Development Tools -->
-  <h3>🛠️ Development Tools</h3>
+
+  <!-- Cloud & Infra -->
+  <h3>☁️ Cloud & Infra</h3>
+  <p>
+    <img src="https://skillicons.dev/icons?i=aws,vercel" />
+    <img src="https://img.shields.io/badge/PWA-5A0FC8?logo=pwa&logoColor=white&style=for-the-badge" alt="PWA" />
+  </p>
+
+  <!-- Tools -->
+  <h3>🛠️ Tools</h3>
   <p>
     <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
     <img src="https://img.shields.io/badge/Jira-%230052CC.svg?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
   </p>
-</div>
 
-<!-- Contribution Snake -->
+</div>
 
 <!-- Contribution Graph -->
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ramialosmann&bg_color=0D1117&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&hide_border=true" width="100%"/>
-
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ramialosmann&bg_color=0D1117&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&hide_border=true" width="100%"/>
 </div>
 
 <!-- Footer -->
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=black&height=120&section=footer&animation=fadeIn" width="100%"/>
 </div>
-
