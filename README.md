@@ -1,6 +1,6 @@
-<div align="center">
-  <img src="assets/banner.svg" width="100%" alt="Rami Al Osman. Software Engineer, Applied AI. Linux enthusiast and open source ambassador. I build chatbots that answer customers on web and WhatsApp, answers pulled from a company's own documents, assistants that call your APIs and finish the task, small language models fine-tuned for the job, the Next.js, Nest.js and React Native around it, and open source themes, plugins and dots for Omarchy."/>
-</div>
+<h1 align="center">Rami Al Osman</h1>
+
+<p align="center">Software Engineer, Applied AI<br>Linux enthusiast and open source ambassador</p>
 
 <p align="center">
   <a href="https://alosman.dev"><img src="https://img.shields.io/badge/ALOSMAN.DEV-0E2A40?style=for-the-badge" alt="Portfolio: alosman.dev" /></a>
@@ -10,7 +10,7 @@
 
 ### Open source
 
-Linux enthusiast and open source ambassador. I run [Omarchy](https://omarchy.org) every day, and what I build for it is public.
+I run [Omarchy](https://omarchy.org) every day, and what I build for it is public.
 
 <p align="center">
   <a href="https://github.com/ramialosmann/omarchy-doom-theme"><img src="https://raw.githubusercontent.com/ramialosmann/omarchy-doom-theme/main/preview.png" width="49%" alt="Doom theme for Omarchy" /></a>
