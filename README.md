@@ -1,85 +1,54 @@
-# Rami Al Osman
-
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=black&height=180&section=header&text=Software%20Engineer%20%7C%20Applied%20AI&fontSize=36&fontColor=FFF&fontAlignY=40&animation=fadeIn" width="100%"/>
+  <img src="assets/hero.svg" width="100%" alt="Rami Al Osman. Software Engineer, Applied AI, in Beirut. I build chatbots that answer customers on web and WhatsApp, answers pulled from a company's own documents, assistants that call your APIs and finish the task, small language models fine-tuned for the job, and the Next.js, Nest.js and React Native around it."/>
 </div>
 
-<p align="center" style="max-width: 70ch; margin: 0 auto; line-height: 1.6; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; padding: 1em;">
-  Software engineer focused on applied AI: RAG, agents, chatbots, and fine-tuned small language models, shipped into production on a Next.js and TypeScript stack. Now a Software Engineer in Applied AI at Tedmob. Before that, shipped e-commerce storefronts, B2B order workflows, and production RAG features for orthodontic labs, hearing-aid distributors, and clinics at Remote Digital, and built websites for German businesses as a freelancer. Daily Claude Code user with a deliberate <b>discuss → plan → verify → execute → test</b> workflow.
+<p align="center">
+  <a href="https://alosman.dev"><img src="https://img.shields.io/badge/ALOSMAN.DEV-0E2A40?style=for-the-badge" alt="Portfolio: alosman.dev" /></a>
+  <a href="https://www.linkedin.com/in/ramialosmann"><img src="https://img.shields.io/badge/LINKEDIN-0E2A40?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:rami@alosman.dev"><img src="https://img.shields.io/badge/RAMI%40ALOSMAN.DEV-0E2A40?style=for-the-badge" alt="Email: rami@alosman.dev" /></a>
 </p>
 
+### Now
+
+Software Engineer, Applied AI at **Tedmob**, a digital product agency in Beirut. The client work is under NDA, so in plain words, I build:
+
+- Chatbots that answer real customers on web and WhatsApp.
+- Answers pulled from a client's own documents and data (RAG): ingest the files, find the right passages, answer from them.
+- Assistants that call the client's APIs and finish a task in several steps, instead of only chatting.
+- Small language models fine-tuned in Python (LoRA), for jobs where a big model is the wrong tool.
+- Test sets and tracing, so a prompt or model change gets checked before it ships.
+- The full stack around all of it: Next.js, Nest.js, React Native.
+
+### Before
+
+**Remote Digital**, 2024 to 2026. A healthcare supply platform for orthodontic labs, hearing-aid distributors and clinics.
+
+- A dashboard builder: users make their own tables, charts and queries, and export the layout as JSON.
+- A 3D viewer in the browser for dental and prosthetic STL models.
+- The web app turned into an installable PWA with offline support and push notifications.
+- RAG features in production with LangChain, traced and regression-checked with Langfuse.
+
+### Freelance
+
+Websites for German businesses, from design to search ranking.
+
+- [elektrotechgmbh.de](https://elektrotechgmbh.de): ECU repair specialist, with a guided repair-request flow.
+- [expert-reinigung.de](https://expert-reinigung.de): commercial cleaning company, with quote requests and WhatsApp contact.
+- [os-cartech.de](https://www.os-cartech.de): car-tech retrofit workshop, with a service catalogue and appointment requests.
+- [hausklar.eu](https://www.hausklar.eu): house clearance company, with a price calculator and a page editor.
+
+### Open source
+
+- [llm-wiki](https://github.com/ramialosmann/llm-wiki): a Claude Code skill that keeps a markdown wiki for each project, in step with git.
+- [omarchy-dune-theme](https://github.com/ramialosmann/omarchy-dune-theme) and [omarchy-doom-theme](https://github.com/ramialosmann/omarchy-doom-theme): dark themes for the Omarchy desktop.
+- [omarchy-herdr-theme](https://github.com/ramialosmann/omarchy-herdr-theme): keeps the Herdr desktop app on your current Omarchy theme.
+
+### Stack
+
+`TypeScript` `Python` `Next.js` `React` `React Native` `Nest.js` `Node.js` `LangChain` `Langfuse` `OpenAI API` `Claude API` `AWS S3` `Vercel`
+
+Daily driver: Claude Code, Neovim, Arch Linux (Omarchy).
+
 <div align="center">
-  <a href="https://alosman.dev" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Portfolio-%23FF6B6B.svg?logo=google-chrome&logoColor=white&style=for-the-badge" alt="Portfolio" />
-  </a>
-
-  <a href="https://www.linkedin.com/in/ramialosmann" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white&style=for-the-badge" alt="LinkedIn" />
-  </a>
-
-  <a href="mailto:rami@alosman.dev" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Email-%23EA4335.svg?logo=gmail&logoColor=white&style=for-the-badge" alt="Email" />
-  </a>
-</div>
-
-<!-- Tech Stack Section -->
-<h2 align="center">
-  <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30">
-  <b>Tech Arsenal</b>
-</h2>
-
-<div align="center">
-
-  <!-- AI / LLM -->
-  <h3>🧠 AI / LLM</h3>
-  <p>
-    <img src="https://img.shields.io/badge/OpenAI-412991?logo=openai&logoColor=white&style=for-the-badge" alt="OpenAI" />
-    <img src="https://img.shields.io/badge/Claude-D97757?logo=anthropic&logoColor=white&style=for-the-badge" alt="Claude" />
-    <img src="https://img.shields.io/badge/Claude%20Code-000000?logo=anthropic&logoColor=white&style=for-the-badge" alt="Claude Code" />
-    <img src="https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white&style=for-the-badge" alt="LangChain" />
-    <img src="https://img.shields.io/badge/Langfuse-E11312?style=for-the-badge" alt="Langfuse" />
-    <img src="https://img.shields.io/badge/RAG-1F6FEB?style=for-the-badge" alt="RAG" />
-    <img src="https://img.shields.io/badge/Agents%20%26%20Tool%20Calling-0E8A16?style=for-the-badge" alt="Agents and tool calling" />
-    <img src="https://img.shields.io/badge/Fine--tuning%20SLMs%20(LoRA%20%2F%20PEFT)-B45309?style=for-the-badge" alt="Fine-tuning SLMs (LoRA / PEFT)" />
-    <img src="https://img.shields.io/badge/Prompt%20Engineering-7A4DFF?style=for-the-badge" alt="Prompt Engineering" />
-  </p>
-
-  <!-- Frontend -->
-  <h3>⚡ Frontend</h3>
-  <p>
-    <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,ts" />
-    <img src="https://img.shields.io/badge/shadcn%2Fui-000000?logo=shadcnui&logoColor=white&style=for-the-badge" alt="shadcn/ui" />
-    <img src="https://img.shields.io/badge/React%20Native-20232A?logo=react&logoColor=61DAFB&style=for-the-badge" alt="React Native" />
-  </p>
-
-  <!-- Backend -->
-  <h3>🚀 Backend</h3>
-  <p>
-    <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,py,ts" />
-  </p>
-
-  <!-- Cloud & Infra -->
-  <h3>☁️ Cloud & Infra</h3>
-  <p>
-    <img src="https://skillicons.dev/icons?i=aws,vercel" />
-    <img src="https://img.shields.io/badge/PWA-5A0FC8?logo=pwa&logoColor=white&style=for-the-badge" alt="PWA" />
-  </p>
-
-  <!-- Tools -->
-  <h3>🛠️ Tools</h3>
-  <p>
-    <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
-    <img src="https://img.shields.io/badge/Jira-%230052CC.svg?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
-  </p>
-
-</div>
-
-<!-- Contribution Graph -->
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ramialosmann&bg_color=0D1117&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&hide_border=true" width="100%"/>
-</div>
-
-<!-- Footer -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=black&height=120&section=footer&animation=fadeIn" width="100%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ramialosmann&bg_color=05070D&color=9BE7FF&line=7DD3FC&point=E6F1FF&area=true&area_color=7DD3FC&hide_border=true" width="100%" alt="Contribution activity graph"/>
 </div>
