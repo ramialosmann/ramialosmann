@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero.svg" width="100%" alt="Rami Al Osman. Software Engineer, Applied AI. I build chatbots that answer customers on web and WhatsApp, answers pulled from a company's own documents, assistants that call your APIs and finish the task, small language models fine-tuned for the job, and the Next.js, Nest.js and React Native around it."/>
+  <img src="assets/hero.svg" width="100%" alt="Rami Al Osman. Software Engineer, Applied AI. Linux enthusiast and open source ambassador. I build chatbots that answer customers on web and WhatsApp, answers pulled from a company's own documents, assistants that call your APIs and finish the task, small language models fine-tuned for the job, the Next.js, Nest.js and React Native around it, and open source themes, plugins and dots for Omarchy."/>
 </div>
 
 <p align="center">
@@ -7,6 +7,23 @@
   <a href="https://www.linkedin.com/in/ramialosmann"><img src="https://img.shields.io/badge/LINKEDIN-0E2A40?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="mailto:rami@alosman.dev"><img src="https://img.shields.io/badge/RAMI%40ALOSMAN.DEV-0E2A40?style=for-the-badge" alt="Email: rami@alosman.dev" /></a>
 </p>
+
+### Open source
+
+Linux enthusiast and open source ambassador. I run [Omarchy](https://omarchy.org) every day, and what I build for it is public.
+
+<p align="center">
+  <a href="https://github.com/ramialosmann/omarchy-doom-theme"><img src="https://raw.githubusercontent.com/ramialosmann/omarchy-doom-theme/main/preview.png" width="49%" alt="Doom theme for Omarchy" /></a>
+  <a href="https://github.com/ramialosmann/omarchy-dune-theme"><img src="https://raw.githubusercontent.com/ramialosmann/omarchy-dune-theme/main/preview.png" width="49%" alt="Dune theme for Omarchy" /></a>
+</p>
+
+- [omarchy](https://github.com/ramialosmann/omarchy): everything I've made for Omarchy, in one place.
+- [omarchy-doom-theme](https://github.com/ramialosmann/omarchy-doom-theme): dark theme. Green-black shadow, candle cream, aged green and old gold.
+- [omarchy-dune-theme](https://github.com/ramialosmann/omarchy-dune-theme): dark theme. Sietch shadow, sandstone, spice and Fremen blue.
+- [omarchy-herdr-theme](https://github.com/ramialosmann/omarchy-herdr-theme): plugin that keeps the Herdr desktop app on your current Omarchy theme.
+- [omarchy-herdr-dots](https://github.com/ramialosmann/omarchy-herdr-dots): my Herdr desktop setup. Keys, layouts and mods.
+- [omarchy-nvim-dots](https://github.com/ramialosmann/omarchy-nvim-dots): my Neovim setup, built on vim.pack.
+- [llm-wiki](https://github.com/ramialosmann/llm-wiki): a Claude Code skill that keeps a markdown wiki for each project, in step with git.
 
 ### Now
 
@@ -37,18 +54,8 @@ Websites for German businesses, from design to search ranking.
 - [os-cartech.de](https://www.os-cartech.de): car-tech retrofit workshop, with a service catalogue and appointment requests.
 - [hausklar.eu](https://www.hausklar.eu): house clearance company, with a price calculator and a page editor.
 
-### Open source
-
-- [llm-wiki](https://github.com/ramialosmann/llm-wiki): a Claude Code skill that keeps a markdown wiki for each project, in step with git.
-- [omarchy-dune-theme](https://github.com/ramialosmann/omarchy-dune-theme) and [omarchy-doom-theme](https://github.com/ramialosmann/omarchy-doom-theme): dark themes for the Omarchy desktop.
-- [omarchy-herdr-theme](https://github.com/ramialosmann/omarchy-herdr-theme): keeps the Herdr desktop app on your current Omarchy theme.
-
 ### Stack
 
 `TypeScript` `Python` `Next.js` `React` `React Native` `Nest.js` `Node.js` `LangChain` `Langfuse` `OpenAI API` `Claude API` `AWS S3` `Vercel`
 
 Daily driver: Claude Code, Neovim, Arch Linux (Omarchy).
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ramialosmann&bg_color=05070D&color=9BE7FF&line=7DD3FC&point=E6F1FF&area=true&area_color=7DD3FC&hide_border=true" width="100%" alt="Contribution activity graph"/>
-</div>
