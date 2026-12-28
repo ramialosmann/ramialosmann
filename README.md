@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero.svg" width="100%" alt="Rami Al Osman. Software Engineer, Applied AI, in Beirut. I build chatbots that answer customers on web and WhatsApp, answers pulled from a company's own documents, assistants that call your APIs and finish the task, small language models fine-tuned for the job, and the Next.js, Nest.js and React Native around it."/>
+  <img src="assets/hero.svg" width="100%" alt="Rami Al Osman. Software Engineer, Applied AI. I build chatbots that answer customers on web and WhatsApp, answers pulled from a company's own documents, assistants that call your APIs and finish the task, small language models fine-tuned for the job, and the Next.js, Nest.js and React Native around it."/>
 </div>
 
 <p align="center">
@@ -10,7 +10,7 @@
 
 ### Now
 
-Software Engineer, Applied AI at **Tedmob**, a digital product agency in Beirut. The client work is under NDA, so in plain words, I build:
+Software Engineer, Applied AI at **Tedmob**, a digital product agency. The client work is under NDA, so in plain words, I build:
 
 - Chatbots that answer real customers on web and WhatsApp.
 - Answers pulled from a client's own documents and data (RAG): ingest the files, find the right passages, answer from them.
