@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero.svg" width="100%" alt="Rami Al Osman. Software Engineer, Applied AI. Linux enthusiast and open source ambassador. I build chatbots that answer customers on web and WhatsApp, answers pulled from a company's own documents, assistants that call your APIs and finish the task, small language models fine-tuned for the job, the Next.js, Nest.js and React Native around it, and open source themes, plugins and dots for Omarchy."/>
+  <img src="assets/banner.svg" width="100%" alt="Rami Al Osman. Software Engineer, Applied AI. Linux enthusiast and open source ambassador. I build chatbots that answer customers on web and WhatsApp, answers pulled from a company's own documents, assistants that call your APIs and finish the task, small language models fine-tuned for the job, the Next.js, Nest.js and React Native around it, and open source themes, plugins and dots for Omarchy."/>
 </div>
 
 <p align="center">
